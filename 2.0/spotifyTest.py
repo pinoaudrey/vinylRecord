@@ -1,11 +1,12 @@
 #!/usr/bin/env python
+import os
 import spotipy
 from spotipy.oauth2 import SpotifyOAuth
 from time import sleep
 
 DEVICE_ID="YOUR_DEVICE_ID"
 CLIENT_ID="YOUR_CLIENT_ID"
-CLIENT_SECRET="YOUR_CLIENT_SECRET"
+CLIENT_SECRET=os.environ["SPOTIFY_CLIENT_SECRET"]
 
 # Spotify Authentication
 sp = spotipy.Spotify(auth_manager=SpotifyOAuth(client_id=CLIENT_ID,
