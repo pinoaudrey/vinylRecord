@@ -1,4 +1,5 @@
 #!/usr/bin/env python
+import os
 from mfrc522 import SimpleMFRC522
 import RPi.GPIO as GPIO
 import spotipy
@@ -7,7 +8,7 @@ from time import sleep
 
 DEVICE_ID="YOUR_DEVICE_ID"
 CLIENT_ID="YOUR_CLIENT_ID"
-CLIENT_SECRET="YOUR_CLIENT_SECRET"
+CLIENT_SECRET=os.environ["SPOTIFY_CLIENT_SECRET"]
 
 while True:
     try:
